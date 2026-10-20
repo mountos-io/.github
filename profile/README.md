@@ -16,6 +16,7 @@ Mount it natively on macOS, Windows, Linux, and Kubernetes, or reach it over S3 
 | --- | --- |
 | [skills](https://github.com/mountos-io/skills) | Agent skills to deploy, integrate, operate, and troubleshoot mountOS |
 | [mountos-admin-sdk](https://github.com/mountos-io/mountos-admin-sdk) | TypeScript, Go, and Rust SDKs |
+| [mountos-native-sdk](https://github.com/mountos-io/mountos-native-sdk) | TypeScript, Go, and Rust SDKs |
 | [mountos-desktop](https://github.com/mountos-io/mountos-desktop) | Desktop app for macOS and Windows |
 | [mountos-admin-client](https://github.com/mountos-io/mountos-admin-client) | Open-source admin dashboard |
 | [mountos-hdfs-sdk](https://github.com/mountos-io/mountos-hdfs-sdk) | Hadoop filesystem jar for Spark, Hive, Trino, and Flink |
