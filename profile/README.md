@@ -9,6 +9,7 @@ Mount it natively on macOS, Windows, Linux, and Kubernetes, or reach it over S3 
 - [Use cases](https://mountos.io/use-cases)
 - [Documentation](https://mountos.io/docs)
 - [Product overview](https://mountos.io/product)
+- [Blogs](https://mountos.io/blog)
 
 ## Repositories
 
